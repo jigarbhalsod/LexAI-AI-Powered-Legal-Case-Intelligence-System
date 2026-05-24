@@ -1,0 +1,75 @@
+{
+  "IPC_SECTION": [
+    "Section 506 IPC",
+    "Section 468 IPC",
+    "Section 153A IPC",
+    "Section 302 IPC",
+    "Section 34 IPC",
+    "Section 471 IPC",
+    "Section 354 IPC",
+    "Section 406 IPC"
+  ],
+  "BNS_SECTION": [
+    "Section 85 BNS",
+    "Section 103 BNS",
+    "Section 152 BNS",
+    "Section 75 BNS"
+  ],
+  "PARTY_PETITIONER": [
+    "Asha Verma",
+    "State of Kerala",
+    "Neha Kapoor",
+    "Sunita Rao",
+    "Riya Sharma",
+    "Priya Nair",
+    "State of Maharashtra",
+    "Meera Iyer"
+  ],
+  "PARTY_RESPONDENT": [
+    "Rahul Bose",
+    "State (NCT of Delhi)",
+    "Mohan Lal",
+    "Bharat Traders",
+    "Raj Nair",
+    "Kavita Nair",
+    "Farhan Ali",
+    "Arjun Mehta"
+  ],
+  "COURT_NAME": [
+    "Madras High Court",
+    "Rajasthan High Court",
+    "Sessions Court at Pune",
+    "High Court of Delhi",
+    "Supreme Court of India",
+    "Karnataka High Court",
+    "Allahabad High Court",
+    "Calcutta High Court"
+  ],
+  "CASE_OUTCOME": [
+    "dismissal",
+    "upheld",
+    "quashing",
+    "acquitted",
+    "set aside",
+    "convicted",
+    "sentenced",
+    "dismissed",
+    "acquittal"
+  ],
+  "DATE_JUDGEMENT": [
+    "3 February 2020",
+    "12 March 2024",
+    "9 May 2022",
+    "30 November 2024",
+    "4 August 2023",
+    "21 July 2021"
+  ],
+  "JUDGE_NAME": [
+    "Justice V. Ramaswamy",
+    "Justice S. K. Rao",
+    "Justice P. N. Desai",
+    "Justice Dev Anand",
+    "Justice Lata Menon",
+    "Justice A. M. Khan"
+  ]
+}
