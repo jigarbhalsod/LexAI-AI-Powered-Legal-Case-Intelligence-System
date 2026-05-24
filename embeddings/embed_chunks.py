@@ -8,6 +8,7 @@ import logging
 import time
 import tracemalloc
 import sys
+from functools import lru_cache
 from pathlib import Path
 from typing import Protocol
 
@@ -81,6 +82,7 @@ class HashingEmbedder:
         return vectors
 
 
+@lru_cache(maxsize=1)
 def load_embedder() -> Embedder:
     """Load Legal-BERT embeddings, then MiniLM, then a deterministic local fallback."""
     for model_name in (PRIMARY_MODEL, FALLBACK_MODEL):
