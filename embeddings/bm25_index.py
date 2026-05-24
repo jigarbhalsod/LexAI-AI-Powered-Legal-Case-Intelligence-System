@@ -105,8 +105,12 @@ def load_index(index_path: Path = BM25_PATH) -> dict[str, Any]:
     """Load a persisted BM25 index, building it first if missing."""
     if not index_path.exists():
         return build_index(output_path=index_path)
-    with index_path.open("rb") as file:
-        return pickle.load(file)
+    try:
+        with index_path.open("rb") as file:
+            return pickle.load(file)
+    except (AttributeError, ModuleNotFoundError, pickle.UnpicklingError) as exc:
+        LOGGER.warning("BM25 pickle is incompatible; rebuilding index: %s", exc)
+        return build_index(output_path=index_path)
 
 
 def search(query: str, top_k: int = 10, index_path: Path = BM25_PATH) -> list[dict[str, Any]]:
