@@ -1,0 +1,455 @@
+[
+  [
+    "Section 85 BNS was mentioned in the domestic cruelty complaint.",
+    {
+      "entities": [
+        [
+          0,
+          14,
+          "BNS_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The Madras High Court considered Section 103 BNS while refusing bail.",
+    {
+      "entities": [
+        [
+          4,
+          21,
+          "COURT_NAME"
+        ],
+        [
+          33,
+          48,
+          "BNS_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Asha Verma appealed to the Rajasthan High Court against dismissal of her complaint.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "PARTY_PETITIONER"
+        ],
+        [
+          27,
+          47,
+          "COURT_NAME"
+        ],
+        [
+          56,
+          65,
+          "CASE_OUTCOME"
+        ]
+      ]
+    }
+  ],
+  [
+    "Justice V. Ramaswamy noted that Section 506 IPC concerns criminal intimidation.",
+    {
+      "entities": [
+        [
+          0,
+          20,
+          "JUDGE_NAME"
+        ],
+        [
+          32,
+          47,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The judgement dated 3 February 2020 identified Rahul Bose as respondent.",
+    {
+      "entities": [
+        [
+          20,
+          35,
+          "DATE_JUDGEMENT"
+        ],
+        [
+          47,
+          57,
+          "PARTY_RESPONDENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The respondent cited Section 152 BNS before the Sessions Court at Pune.",
+    {
+      "entities": [
+        [
+          21,
+          36,
+          "BNS_SECTION"
+        ],
+        [
+          48,
+          70,
+          "COURT_NAME"
+        ]
+      ]
+    }
+  ],
+  [
+    "On 12 March 2024, Justice S. K. Rao upheld the conviction under Section 468 IPC.",
+    {
+      "entities": [
+        [
+          3,
+          16,
+          "DATE_JUDGEMENT"
+        ],
+        [
+          18,
+          35,
+          "JUDGE_NAME"
+        ],
+        [
+          36,
+          42,
+          "CASE_OUTCOME"
+        ],
+        [
+          64,
+          79,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Justice P. N. Desai recorded the judgement date as 9 May 2022.",
+    {
+      "entities": [
+        [
+          0,
+          19,
+          "JUDGE_NAME"
+        ],
+        [
+          51,
+          61,
+          "DATE_JUDGEMENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The State of Kerala relied on Section 153A IPC during arguments.",
+    {
+      "entities": [
+        [
+          4,
+          19,
+          "PARTY_PETITIONER"
+        ],
+        [
+          30,
+          46,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Neha Kapoor sought quashing against State (NCT of Delhi).",
+    {
+      "entities": [
+        [
+          0,
+          11,
+          "PARTY_PETITIONER"
+        ],
+        [
+          36,
+          56,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          19,
+          27,
+          "CASE_OUTCOME"
+        ]
+      ]
+    }
+  ],
+  [
+    "The Court acquitted Mohan Lal of the charge under Section 302 IPC.",
+    {
+      "entities": [
+        [
+          10,
+          19,
+          "CASE_OUTCOME"
+        ],
+        [
+          20,
+          29,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          50,
+          65,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The trial court order was set aside on 30 November 2024.",
+    {
+      "entities": [
+        [
+          26,
+          35,
+          "CASE_OUTCOME"
+        ],
+        [
+          39,
+          55,
+          "DATE_JUDGEMENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Petitioner Sunita Rao obtained relief from Justice Dev Anand.",
+    {
+      "entities": [
+        [
+          11,
+          21,
+          "PARTY_PETITIONER"
+        ],
+        [
+          43,
+          60,
+          "JUDGE_NAME"
+        ]
+      ]
+    }
+  ],
+  [
+    "Justice Lata Menon convicted the respondent under Section 34 IPC.",
+    {
+      "entities": [
+        [
+          0,
+          18,
+          "JUDGE_NAME"
+        ],
+        [
+          19,
+          28,
+          "CASE_OUTCOME"
+        ],
+        [
+          50,
+          64,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Justice A. M. Khan sentenced the accused under Section 471 IPC.",
+    {
+      "entities": [
+        [
+          0,
+          18,
+          "JUDGE_NAME"
+        ],
+        [
+          19,
+          28,
+          "CASE_OUTCOME"
+        ],
+        [
+          47,
+          62,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Section 75 BNS was read with Section 354 IPC in the charge sheet.",
+    {
+      "entities": [
+        [
+          0,
+          14,
+          "BNS_SECTION"
+        ],
+        [
+          29,
+          44,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Riya Sharma filed the petition before the High Court of Delhi on 4 August 2023.",
+    {
+      "entities": [
+        [
+          0,
+          11,
+          "PARTY_PETITIONER"
+        ],
+        [
+          42,
+          61,
+          "COURT_NAME"
+        ],
+        [
+          65,
+          78,
+          "DATE_JUDGEMENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Bharat Traders was the respondent in proceedings under Section 406 IPC.",
+    {
+      "entities": [
+        [
+          0,
+          14,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          55,
+          70,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The complainant named Priya Nair as petitioner and Raj Nair as respondent.",
+    {
+      "entities": [
+        [
+          22,
+          32,
+          "PARTY_PETITIONER"
+        ],
+        [
+          51,
+          59,
+          "PARTY_RESPONDENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "The Supreme Court of India dismissed the appeal against Kavita Nair.",
+    {
+      "entities": [
+        [
+          4,
+          26,
+          "COURT_NAME"
+        ],
+        [
+          27,
+          36,
+          "CASE_OUTCOME"
+        ],
+        [
+          56,
+          67,
+          "PARTY_RESPONDENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "On 21 July 2021, the Karnataka High Court restored the trial.",
+    {
+      "entities": [
+        [
+          3,
+          15,
+          "DATE_JUDGEMENT"
+        ],
+        [
+          21,
+          41,
+          "COURT_NAME"
+        ]
+      ]
+    }
+  ],
+  [
+    "The respondent Farhan Ali appeared before the Allahabad High Court.",
+    {
+      "entities": [
+        [
+          15,
+          25,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          46,
+          66,
+          "COURT_NAME"
+        ]
+      ]
+    }
+  ],
+  [
+    "The State of Maharashtra challenged the acquittal of Arjun Mehta.",
+    {
+      "entities": [
+        [
+          4,
+          24,
+          "PARTY_PETITIONER"
+        ],
+        [
+          40,
+          49,
+          "CASE_OUTCOME"
+        ],
+        [
+          53,
+          64,
+          "PARTY_RESPONDENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Meera Iyer petitioned the Calcutta High Court for anticipatory bail.",
+    {
+      "entities": [
+        [
+          0,
+          10,
+          "PARTY_PETITIONER"
+        ],
+        [
+          26,
+          45,
+          "COURT_NAME"
+        ]
+      ]
+    }
+  ]
+]

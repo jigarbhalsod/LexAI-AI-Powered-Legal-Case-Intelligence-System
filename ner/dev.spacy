@@ -1,0 +1,119 @@
+[
+  [
+    "Union of India argued that Section 124A IPC protected national security.",
+    {
+      "entities": [
+        [
+          0,
+          14,
+          "PARTY_PETITIONER"
+        ],
+        [
+          27,
+          43,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "Kavita Nair was granted protection by Justice R. Nariman on 18 January 2025.",
+    {
+      "entities": [
+        [
+          0,
+          11,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          38,
+          56,
+          "JUDGE_NAME"
+        ],
+        [
+          60,
+          75,
+          "DATE_JUDGEMENT"
+        ]
+      ]
+    }
+  ],
+  [
+    "Section 316 BNS was invoked by the prosecution in the fraud case.",
+    {
+      "entities": [
+        [
+          0,
+          15,
+          "BNS_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The High Court of Bombay convicted Arjun Mehta under Section 420 IPC.",
+    {
+      "entities": [
+        [
+          4,
+          24,
+          "COURT_NAME"
+        ],
+        [
+          35,
+          46,
+          "PARTY_RESPONDENT"
+        ],
+        [
+          53,
+          68,
+          "IPC_SECTION"
+        ],
+        [
+          25,
+          34,
+          "CASE_OUTCOME"
+        ]
+      ]
+    }
+  ],
+  [
+    "Justice Meera Khanna held that Section 498A IPC arose from matrimonial allegations.",
+    {
+      "entities": [
+        [
+          0,
+          20,
+          "JUDGE_NAME"
+        ],
+        [
+          31,
+          47,
+          "IPC_SECTION"
+        ]
+      ]
+    }
+  ],
+  [
+    "The appeal by State of Gujarat was allowed by the Gujarat High Court.",
+    {
+      "entities": [
+        [
+          14,
+          30,
+          "PARTY_PETITIONER"
+        ],
+        [
+          35,
+          42,
+          "CASE_OUTCOME"
+        ],
+        [
+          50,
+          68,
+          "COURT_NAME"
+        ]
+      ]
+    }
+  ]
+]
