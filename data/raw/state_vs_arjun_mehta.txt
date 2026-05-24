@@ -1,0 +1,14 @@
+State of Maharashtra v. Arjun Mehta
+High Court of Bombay
+Date: 12 March 2024
+Parties: State of Maharashtra as Appellant; Arjun Mehta as Respondent
+IPC Sections Cited: Section 420 IPC, Section 468 IPC, Section 471 IPC
+
+Facts:
+The prosecution alleged that Arjun Mehta induced a cooperative housing society in Pune to transfer a maintenance reserve by producing forged approval letters. The complaint was filed by the secretary of the society after the bank informed him that the letters did not match any record of the managing committee. The trial court found inconsistencies in the statements of two clerks and acquitted the accused. The State appealed, arguing that the electronic bank records and the recovery of the forged letterhead were sufficient to prove dishonest intention from the beginning.
+
+Judgment:
+The High Court observed that cheating under Section 420 IPC requires proof of deception at the inception of the transaction. The recovery memo was supported by two independent witnesses and the forensic report connected the altered letterhead to the printer seized from the respondent's office. The Court held that minor contradictions about the exact time of the meeting did not destroy the prosecution case. For Section 468 IPC, the evidence showed that the document was forged for the purpose of cheating. Use of the forged approval letter before the bank attracted Section 471 IPC.
+
+Outcome:
+The appeal was allowed. The acquittal was set aside and Arjun Mehta was convicted under Sections 420, 468, and 471 IPC. The matter was remitted to the trial court for hearing on sentence. The Court clarified that the conviction rested on documentary and forensic evidence rather than suspicion alone.

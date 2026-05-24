@@ -6,7 +6,8 @@ faiss_index/
 *.index
 wandb/
 data/processed/
-data/raw/
+data/raw/*
+!data/raw/*.txt
 models/
 ner/legal_ner_model/
 *.npy

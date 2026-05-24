@@ -1,0 +1,15 @@
+Union of India v. Kavita Nair
+Supreme Court of India
+Date: 18 January 2025
+Parties: Union of India as Appellant; Kavita Nair as Respondent
+IPC Sections Cited: Section 124A IPC, Section 153A IPC
+BNS Sections Cited: Section 152 BNS
+
+Facts:
+The respondent, a university lecturer, delivered a public speech criticizing a proposed security policy. A criminal case was registered alleging sedition and promotion of enmity between groups. The High Court granted relief and restrained coercive steps, holding that the speech was political criticism. The Union of India appealed, contending that the speech caused public disorder and that the new Bharatiya Nyaya Sanhita provision on acts endangering sovereignty should guide the interpretation of pending prosecutions.
+
+Judgment:
+The Supreme Court held that strong criticism of government policy is protected unless it incites violence or creates a proximate threat to public order. The Court noted that Section 124A IPC had to be read in light of constitutional free speech principles and existing precedent. On Section 153A IPC, the prosecution failed to identify words promoting enmity between religious, racial, linguistic, or regional groups. The Court also cautioned that Section 152 BNS could not be applied retrospectively to conduct that occurred before the provision came into force, though future cases may require separate analysis under the new statute.
+
+Outcome:
+The appeal was dismissed. The interim protection granted by the High Court was upheld, and the investigating agency was directed not to arrest Kavita Nair without fresh judicial scrutiny. The Court stated that disagreement with government policy, without incitement to violence, cannot be treated as a criminal offence.
