@@ -38,8 +38,8 @@ def save_pattern_model(train_path: Path = TRAIN_PATH, model_dir: Path = MODEL_DI
     """Save exact-match entity patterns when spaCy is unavailable."""
     examples = load_json_fallback(train_path)
     patterns: dict[str, list[str]] = {label: [] for label in ENTITY_LABELS}
-    for text, annotations in examples:
-        for start, end, label in annotations["entities"]:
+    for text, entity_annotations in examples:
+        for start, end, label in entity_annotations["entities"]:
             value = text[int(start) : int(end)]
             if value not in patterns[label]:
                 patterns[label].append(value)

@@ -1,0 +1,20 @@
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"api/main.py" = ["E402"]
+"embeddings/embed_chunks.py" = ["E402"]
+"embeddings/evaluate_retrieval.py" = ["E402"]
+"ner/ner_pipeline.py" = ["E402"]
+"ner/prepare_ner_data.py" = ["E402"]
+"ner/train_ner.py" = ["E402"]
+"rag/agent.py" = ["E402"]
+"rag/rag_chain.py" = ["E402"]
+"retrieval/chroma_store.py" = ["E402"]
+"retrieval/faiss_store.py" = ["E402"]
+"retrieval/hybrid_retriever.py" = ["E402"]
+"retrieval/reranker.py" = ["E402"]

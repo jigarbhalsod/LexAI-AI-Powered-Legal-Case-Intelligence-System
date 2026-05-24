@@ -116,8 +116,8 @@ def prepare_data() -> Counter[str]:
     write_docbin(train_examples, TRAIN_PATH)
     write_docbin(dev_examples, DEV_PATH)
     distribution: Counter[str] = Counter()
-    for _, annotations in examples:
-        distribution.update(label for _, _, label in annotations["entities"])
+    for _, entity_annotations in examples:
+        distribution.update(label for _, _, label in entity_annotations["entities"])
     for label in ENTITY_LABELS:
         distribution.setdefault(label, 0)
     return distribution

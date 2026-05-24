@@ -20,7 +20,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from ner.ner_pipeline import extract_entities, extract_from_chunks
+from ner.ner_pipeline import extract_from_chunks
 from rag.plain_language import translate_charges
 from rag.rag_chain import answer_question
 from retrieval.hybrid_retriever import hybrid_search
