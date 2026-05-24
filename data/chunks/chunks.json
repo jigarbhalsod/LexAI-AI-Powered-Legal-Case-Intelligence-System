@@ -1,0 +1,149 @@
+[
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_0",
+    "text": "Riya Sharma v. State (NCT of Delhi)\nHigh Court of Delhi\nDate: 4 August 2023\nParties: Riya Sharma as Petitioner; State (NCT of Delhi) as Respondent\nIPC Sections Cited: Section 498A IPC, Section 406 IPC, Section 34 IPC\nFacts:",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 0
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_1",
+    "text": "The petitioner sought quashing of an FIR registered at Malviya Nagar police station. The FIR alleged cruelty for dowry demand and misappropriation of jewellery by the petitioner's husband and his relatives. During mediation before the Delhi High Court Mediation Centre, the complainant and the accused family entered into a settlement. The complainant stated that she had received return of her streedhan articles and permanent alimony",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 1
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_2",
+    "text": ". The State opposed blanket quashing only to the extent that the allegations were serious and involved family members who had not joined the settlement earlier.",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 2
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_3",
+    "text": "Judgment:",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 3
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_4",
+    "text": "The Court considered the settlement deed, statements of the complainant, and the absence of any continuing threat. It noted that offences under Section 498A IPC and Section 406 IPC arise from matrimonial discord and may be quashed where continuation of criminal proceedings would be an abuse of process. The Court also observed that Section 34 IPC did not create a separate offence but attributed common intention where facts supported joint participation",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 4
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_5",
+    "text": ". Since the complainant voluntarily affirmed the compromise, the Court found no public interest in forcing a full trial.",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 5
+  },
+  {
+    "chunk_id": "riya_sharma_vs_state_delhi_chunk_6",
+    "text": "Outcome:\nThe petition was allowed and the FIR was quashed against all named accused. The Court recorded that quashing did not amount to a declaration that the original allegations were false. It only reflected that the matrimonial dispute had been privately resolved and that further prosecution would serve no useful purpose.",
+    "doc_id": "riya_sharma_vs_state_delhi",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\riya_sharma_vs_state_delhi.txt",
+    "chunk_index": 6
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_0",
+    "text": "State of Maharashtra v. Arjun Mehta\nHigh Court of Bombay\nDate: 12 March 2024\nParties: State of Maharashtra as Appellant; Arjun Mehta as Respondent\nIPC Sections Cited: Section 420 IPC, Section 468 IPC, Section 471 IPC\nFacts:",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 0
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_1",
+    "text": "The prosecution alleged that Arjun Mehta induced a cooperative housing society in Pune to transfer a maintenance reserve by producing forged approval letters. The complaint was filed by the secretary of the society after the bank informed him that the letters did not match any record of the managing committee. The trial court found inconsistencies in the statements of two clerks and acquitted the accused",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 1
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_2",
+    "text": ". The State appealed, arguing that the electronic bank records and the recovery of the forged letterhead were sufficient to prove dishonest intention from the beginning.",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 2
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_3",
+    "text": "Judgment:",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 3
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_4",
+    "text": "The High Court observed that cheating under Section 420 IPC requires proof of deception at the inception of the transaction. The recovery memo was supported by two independent witnesses and the forensic report connected the altered letterhead to the printer seized from the respondent's office. The Court held that minor contradictions about the exact time of the meeting did not destroy the prosecution case. For Section 468 IPC, the evidence showed that the document was forged for the purpose of cheating",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 4
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_5",
+    "text": ". Use of the forged approval letter before the bank attracted Section 471 IPC.",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 5
+  },
+  {
+    "chunk_id": "state_vs_arjun_mehta_chunk_6",
+    "text": "Outcome:\nThe appeal was allowed. The acquittal was set aside and Arjun Mehta was convicted under Sections 420, 468, and 471 IPC. The matter was remitted to the trial court for hearing on sentence. The Court clarified that the conviction rested on documentary and forensic evidence rather than suspicion alone.",
+    "doc_id": "state_vs_arjun_mehta",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\state_vs_arjun_mehta.txt",
+    "chunk_index": 6
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_0",
+    "text": "Union of India v. Kavita Nair\nSupreme Court of India\nDate: 18 January 2025\nParties: Union of India as Appellant; Kavita Nair as Respondent\nIPC Sections Cited: Section 124A IPC, Section 153A IPC\nBNS Sections Cited: Section 152 BNS\nFacts:",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 0
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_1",
+    "text": "The respondent, a university lecturer, delivered a public speech criticizing a proposed security policy. A criminal case was registered alleging sedition and promotion of enmity between groups. The High Court granted relief and restrained coercive steps, holding that the speech was political criticism",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 1
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_2",
+    "text": ". The Union of India appealed, contending that the speech caused public disorder and that the new Bharatiya Nyaya Sanhita provision on acts endangering sovereignty should guide the interpretation of pending prosecutions.",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 2
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_3",
+    "text": "Judgment:",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 3
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_4",
+    "text": "The Supreme Court held that strong criticism of government policy is protected unless it incites violence or creates a proximate threat to public order. The Court noted that Section 124A IPC had to be read in light of constitutional free speech principles and existing precedent. On Section 153A IPC, the prosecution failed to identify words promoting enmity between religious, racial, linguistic, or regional groups",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 4
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_5",
+    "text": ". The Court also cautioned that Section 152 BNS could not be applied retrospectively to conduct that occurred before the provision came into force, though future cases may require separate analysis under the new statute.",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 5
+  },
+  {
+    "chunk_id": "union_of_india_vs_kavita_nair_chunk_6",
+    "text": "Outcome:\nThe appeal was dismissed. The interim protection granted by the High Court was upheld, and the investigating agency was directed not to arrest Kavita Nair without fresh judicial scrutiny. The Court stated that disagreement with government policy, without incitement to violence, cannot be treated as a criminal offence.",
+    "doc_id": "union_of_india_vs_kavita_nair",
+    "source": "D:\\PROJECT\\lexai\\data\\raw\\union_of_india_vs_kavita_nair.txt",
+    "chunk_index": 6
+  }
+]
