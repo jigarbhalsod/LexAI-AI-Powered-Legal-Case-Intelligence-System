@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+faiss_index/
+*.index
+wandb/
+data/processed/
+data/raw/
+models/
+ner/legal_ner_model/
+*.npy
+*.pkl
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
