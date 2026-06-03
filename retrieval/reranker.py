@@ -26,31 +26,81 @@ RERANKER_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 
 
 class RerankerModel(Protocol):
-    """Protocol for reranking model implementations."""
+    """Define the interface expected from reranking model implementations.
+
+    Args:
+        None.
+
+    Returns:
+        A protocol type for objects that score query-document pairs.
+    """
 
     def predict(self, pairs: list[tuple[str, str]]) -> list[float]:
-        """Score query-document pairs."""
+        """Score query-document pairs.
+
+        Args:
+            pairs: Query and candidate-text pairs to score.
+
+        Returns:
+            Relevance scores aligned with the input pair order.
+        """
 
 
 class CrossEncoderModel:
-    """SentenceTransformers cross-encoder reranking backend."""
+    """Wrap a SentenceTransformers cross-encoder reranking backend.
+
+    Args:
+        model_name: SentenceTransformers model identifier to load.
+
+    Returns:
+        A cross-encoder model wrapper for relevance scoring.
+    """
 
     def __init__(self, model_name: str = RERANKER_MODEL) -> None:
+        """Initialize the cross-encoder model.
+
+        Args:
+            model_name: SentenceTransformers model identifier to load.
+
+        Returns:
+            None.
+        """
         from sentence_transformers import CrossEncoder
 
         self.model = CrossEncoder(model_name)
 
     def predict(self, pairs: list[tuple[str, str]]) -> list[float]:
-        """Predict relevance scores for pairs."""
+        """Predict relevance scores for query-document pairs.
+
+        Args:
+            pairs: Query and candidate-text pairs to score.
+
+        Returns:
+            Floating-point relevance scores aligned with the input pair order.
+        """
         scores = self.model.predict(pairs)
         return [float(score) for score in scores]
 
 
 class LexicalOverlapReranker:
-    """Local fallback reranker based on query-token overlap."""
+    """Provide a local fallback reranker based on query-token overlap.
+
+    Args:
+        None.
+
+    Returns:
+        A lightweight reranker usable when the cross-encoder is unavailable.
+    """
 
     def predict(self, pairs: list[tuple[str, str]]) -> list[float]:
-        """Score pairs by normalized lexical overlap."""
+        """Score pairs by normalized lexical overlap.
+
+        Args:
+            pairs: Query and candidate-text pairs to score.
+
+        Returns:
+            Overlap-based relevance scores aligned with the input pair order.
+        """
         scores: list[float] = []
         for query, text in pairs:
             query_terms = set(re.findall(r"\w+", query.lower()))
@@ -64,7 +114,14 @@ class LexicalOverlapReranker:
 
 @lru_cache(maxsize=1)
 def load_reranker() -> RerankerModel:
-    """Load the cross-encoder model with a graceful local fallback."""
+    """Load the cross-encoder model with a graceful local fallback.
+
+    Args:
+        None.
+
+    Returns:
+        A reranker model implementation that can score query-document pairs.
+    """
     try:
         LOGGER.info("Loading reranker model %s", RERANKER_MODEL)
         return CrossEncoderModel()
@@ -74,7 +131,16 @@ def load_reranker() -> RerankerModel:
 
 
 def rerank(query: str, candidates: list[dict[str, Any]], top_k: int = 5) -> list[dict[str, Any]]:
-    """Rerank hybrid retrieval candidates with cross-encoder relevance scores."""
+    """Rerank hybrid retrieval candidates with cross-encoder relevance scores.
+
+    Args:
+        query: User query used to score candidate relevance.
+        candidates: Hybrid retrieval candidate dictionaries containing text and metadata.
+        top_k: Number of reranked candidates to return.
+
+    Returns:
+        Candidate dictionaries sorted by cross-encoder score.
+    """
     if not candidates:
         return []
     model = load_reranker()
@@ -88,7 +154,14 @@ def rerank(query: str, candidates: list[dict[str, Any]], top_k: int = 5) -> list
 
 
 def main() -> None:
-    """Show retrieval order before and after reranking for a test query."""
+    """Show retrieval order before and after reranking for a test query.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     query = "What happened in the case about sedition and protected public speech?"
     candidates = hybrid_search(query, top_k=8)
     print("Before reranking:")

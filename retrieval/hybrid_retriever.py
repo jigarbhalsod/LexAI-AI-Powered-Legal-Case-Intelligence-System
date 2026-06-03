@@ -23,7 +23,14 @@ from retrieval import faiss_store
 
 
 def min_max_normalize(results: list[dict[str, Any]]) -> dict[str, float]:
-    """Normalize result scores to the [0, 1] range keyed by chunk ID."""
+    """Normalize retrieval scores to the [0, 1] range keyed by chunk ID.
+
+    Args:
+        results: Retrieval result dictionaries containing ``chunk_id`` and ``score`` fields.
+
+    Returns:
+        A mapping from chunk ID to normalized floating-point score.
+    """
     if not results:
         return {}
     scores = [float(result["score"]) for result in results]
@@ -35,7 +42,16 @@ def min_max_normalize(results: list[dict[str, Any]]) -> dict[str, float]:
 
 
 def hybrid_search(query: str, top_k: int = 10, alpha: float = 0.5) -> list[dict[str, Any]]:
-    """Fuse BM25 and dense FAISS results with a configurable alpha weight."""
+    """Fuse BM25 and dense FAISS results with configurable alpha weighting.
+
+    Args:
+        query: Legal search query to retrieve against the sparse and dense indexes.
+        top_k: Number of fused candidates to return.
+        alpha: Weight assigned to dense scores, where ``1 - alpha`` weights BM25 scores.
+
+    Returns:
+        Ranked candidate dictionaries with fused, BM25, and dense scores.
+    """
     if not 0.0 <= alpha <= 1.0:
         raise ValueError("alpha must be between 0.0 and 1.0")
     bm25_results = bm25_index.search(query, top_k=20)
@@ -53,7 +69,14 @@ def hybrid_search(query: str, top_k: int = 10, alpha: float = 0.5) -> list[dict[
 
 
 def main() -> None:
-    """Compare BM25-only, dense-only, and hybrid results for a legal query."""
+    """Compare BM25-only, dense-only, and hybrid results for a legal query.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     query = "Section 420 IPC forged bank approval letter"
     print(f"Query: {query}")
     print("\nBM25-only")

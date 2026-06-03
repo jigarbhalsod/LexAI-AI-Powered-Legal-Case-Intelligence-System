@@ -37,13 +37,29 @@ Context:
 
 
 class HybridRerankRetriever(BaseRetriever):
-    """LangChain retriever backed by hybrid search and cross-encoder reranking."""
+    """Retrieve legal chunks with hybrid search followed by cross-encoder reranking.
+
+    Args:
+        top_k: Number of reranked documents to return.
+        alpha: Dense-score weight used during hybrid score fusion.
+
+    Returns:
+        A LangChain retriever that emits source-cited legal documents.
+    """
 
     top_k: int = 5
     alpha: float = 0.5
 
     def _get_relevant_documents(self, query: str, *, run_manager: Any | None = None) -> list[Document]:
-        """Retrieve reranked legal chunks for a query."""
+        """Retrieve reranked legal chunks for a query.
+
+        Args:
+            query: Legal question or search query.
+            run_manager: Optional LangChain callback manager.
+
+        Returns:
+            LangChain documents containing chunk text and source metadata.
+        """
         candidates = hybrid_search(query, top_k=max(self.top_k * 4, 10), alpha=self.alpha)
         ranked = rerank(query, candidates, top_k=self.top_k)
         return [
@@ -56,7 +72,14 @@ class HybridRerankRetriever(BaseRetriever):
 
 
 def _load_llm() -> Any:
-    """Load an LLM for RAG or return a deterministic local fallback."""
+    """Load an LLM for RAG or return a deterministic local fallback.
+
+    Args:
+        None.
+
+    Returns:
+        A LangChain-compatible LLM instance.
+    """
     if os.getenv("HF_TOKEN"):
         try:
             from langchain_community.llms import HuggingFaceHub
@@ -76,7 +99,15 @@ def _load_llm() -> Any:
 
 
 def build_rag_chain(top_k: int = 5, alpha: float = 0.5) -> Any:
-    """Build a LangChain retrieval chain for legal question answering."""
+    """Build a LangChain retrieval chain for legal question answering.
+
+    Args:
+        top_k: Number of reranked source chunks to provide as context.
+        alpha: Dense-score weight used during hybrid score fusion.
+
+    Returns:
+        A LangChain retrieval chain configured with the LexAI prompt.
+    """
     retriever = HybridRerankRetriever(top_k=top_k, alpha=alpha)
     prompt = ChatPromptTemplate.from_messages([("system", SYSTEM_PROMPT), ("human", "{input}")])
     document_chain = create_stuff_documents_chain(_load_llm(), prompt)
@@ -84,7 +115,16 @@ def build_rag_chain(top_k: int = 5, alpha: float = 0.5) -> Any:
 
 
 def answer_question(question: str, top_k: int = 5, alpha: float = 0.5) -> dict[str, Any]:
-    """Answer a legal question and return source chunk/doc identifiers."""
+    """Answer a legal question and return source chunk and document identifiers.
+
+    Args:
+        question: Legal question to answer with retrieved judgement context.
+        top_k: Number of reranked source chunks to use.
+        alpha: Dense-score weight used during hybrid score fusion.
+
+    Returns:
+        Dictionary containing the answer text and cited source identifiers.
+    """
     retriever = HybridRerankRetriever(top_k=top_k, alpha=alpha)
     documents = retriever.invoke(question)
     chain = build_rag_chain(top_k=top_k, alpha=alpha)
@@ -98,7 +138,14 @@ def answer_question(question: str, top_k: int = 5, alpha: float = 0.5) -> dict[s
 
 
 def main() -> None:
-    """Run a sample legal RAG question."""
+    """Run a sample legal RAG question.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     result = answer_question("Can criticism of government policy be treated as sedition?", top_k=3)
     print(result["answer"])
     print(result["sources"])

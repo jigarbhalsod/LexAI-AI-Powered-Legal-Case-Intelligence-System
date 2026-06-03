@@ -28,13 +28,35 @@ CHUNKS_PATH = PROJECT_ROOT / "data" / "chunks" / "chunks.json"
 
 
 class PatternNER:
-    """Exact-match pattern fallback for legal NER inference."""
+    """Run exact-match pattern fallback inference for legal NER.
+
+    Args:
+        patterns: Mapping of entity labels to known string values.
+
+    Returns:
+        A pattern-based extractor for legal entity labels.
+    """
 
     def __init__(self, patterns: dict[str, list[str]]) -> None:
+        """Initialize the pattern NER fallback.
+
+        Args:
+            patterns: Mapping of entity labels to known string values.
+
+        Returns:
+            None.
+        """
         self.patterns = patterns
 
     def extract(self, text: str) -> dict[str, list[str]]:
-        """Extract known pattern values from text."""
+        """Extract known pattern values from text.
+
+        Args:
+            text: Input judgement text or chunk text.
+
+        Returns:
+            Entity values grouped by supported label.
+        """
         grouped = empty_entity_dict()
         for label, values in self.patterns.items():
             for value in values:
@@ -44,18 +66,39 @@ class PatternNER:
 
 
 def empty_entity_dict() -> dict[str, list[str]]:
-    """Return an entity dictionary containing every supported label."""
+    """Create an empty entity dictionary containing every supported label.
+
+    Args:
+        None.
+
+    Returns:
+        Mapping from each supported entity label to an empty list.
+    """
     return {label: [] for label in ENTITY_LABELS}
 
 
 def _ensure_model() -> None:
-    """Train or create a fallback model if no model artifact exists."""
+    """Train or create a fallback model if no model artifact exists.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     if not MODEL_DIR.exists():
         train()
 
 
 def load_pipeline() -> Any:
-    """Load a spaCy model or the pattern fallback model."""
+    """Load a spaCy model or the pattern fallback model.
+
+    Args:
+        None.
+
+    Returns:
+        A spaCy NER pipeline or ``PatternNER`` fallback extractor.
+    """
     _ensure_model()
     patterns_path = MODEL_DIR / "patterns.json"
     if patterns_path.exists():
@@ -71,12 +114,26 @@ def load_pipeline() -> Any:
 
 
 def _dedupe(grouped: dict[str, list[str]]) -> dict[str, list[str]]:
-    """Deduplicate entities while preserving insertion order."""
+    """Deduplicate entities while preserving insertion order.
+
+    Args:
+        grouped: Entity values grouped by label.
+
+    Returns:
+        Entity values grouped by label with duplicates removed.
+    """
     return {label: list(dict.fromkeys(values)) for label, values in grouped.items()}
 
 
 def extract_entities(text: str) -> dict[str, list[str]]:
-    """Extract legal entities from a text string grouped by label."""
+    """Extract legal entities from text and group them by label.
+
+    Args:
+        text: Judgement text or retrieved chunk text to process.
+
+    Returns:
+        Extracted IPC/BNS sections, parties, outcomes, and related labels.
+    """
     grouped = empty_entity_dict()
     if not text:
         return grouped
@@ -90,7 +147,14 @@ def extract_entities(text: str) -> dict[str, list[str]]:
 
 
 def extract_from_chunks(chunks: list[dict[str, Any]]) -> dict[str, list[str]]:
-    """Extract and aggregate unique legal entities across chunk dictionaries."""
+    """Extract and aggregate unique legal entities across chunk dictionaries.
+
+    Args:
+        chunks: Chunk dictionaries containing a ``text`` field.
+
+    Returns:
+        Aggregated entity values grouped by supported label.
+    """
     grouped = empty_entity_dict()
     for chunk in chunks:
         entities = extract_entities(chunk.get("text", ""))
@@ -100,7 +164,14 @@ def extract_from_chunks(chunks: list[dict[str, Any]]) -> dict[str, list[str]]:
 
 
 def main() -> None:
-    """Run NER over the sample processed judgements and print entities."""
+    """Run NER over the sample processed judgements and print entities.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     for path in sorted(PROCESSED_DIR.glob("*.json")):
         document = json.loads(path.read_text(encoding="utf-8"))
         print(f"\n{document['doc_id']}")

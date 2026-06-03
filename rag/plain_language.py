@@ -44,7 +44,14 @@ COMMON_CHARGE_EXPLANATIONS = {
 
 
 def _load_llm() -> Any | None:
-    """Load the configured Hugging Face LLM when an API token is available."""
+    """Load the configured Hugging Face LLM when an API token is available.
+
+    Args:
+        None.
+
+    Returns:
+        A LangChain-compatible LLM, or ``None`` when no LLM is available.
+    """
     if not os.getenv("HF_TOKEN"):
         return None
     try:
@@ -61,7 +68,14 @@ def _load_llm() -> Any | None:
 
 
 def _section_number(section: str) -> str | None:
-    """Extract the first numeric section identifier from a charge string."""
+    """Extract the first numeric section identifier from a charge string.
+
+    Args:
+        section: IPC or BNS section label.
+
+    Returns:
+        Parsed section number, or ``None`` when no section number is present.
+    """
     import re
 
     match = re.search(r"\d+[A-Z]?", section.upper())
@@ -69,7 +83,15 @@ def _section_number(section: str) -> str | None:
 
 
 def _template_translate_charges(ipc_sections: list[str], case_context: str) -> str:
-    """Produce a deterministic plain-language explanation without an LLM."""
+    """Produce a deterministic plain-language explanation without an LLM.
+
+    Args:
+        ipc_sections: IPC or BNS section labels to explain.
+        case_context: Case facts or judgement text used as surrounding context.
+
+    Returns:
+        Plain-language explanation generated from local templates.
+    """
     if not ipc_sections:
         return "No IPC or BNS sections were provided, so there are no charges to explain."
     lines = []
@@ -81,7 +103,15 @@ def _template_translate_charges(ipc_sections: list[str], case_context: str) -> s
 
 
 def translate_charges(ipc_sections: list[str], case_context: str) -> str:
-    """Explain IPC/BNS charges in plain English for non-lawyer users."""
+    """Explain IPC/BNS charges in plain English for non-lawyer users.
+
+    Args:
+        ipc_sections: IPC or BNS section labels to explain.
+        case_context: Case facts or judgement text used as surrounding context.
+
+    Returns:
+        Plain-language explanation of the supplied charges.
+    """
     llm = _load_llm()
     if llm is None:
         return _template_translate_charges(ipc_sections, case_context)
@@ -90,7 +120,15 @@ def translate_charges(ipc_sections: list[str], case_context: str) -> str:
 
 
 def summarize_outcome(outcome_entity: str, case_context: str) -> str:
-    """Summarize a legal outcome in one plain-English sentence."""
+    """Summarize a legal outcome in one plain-English sentence.
+
+    Args:
+        outcome_entity: Extracted case outcome label or phrase.
+        case_context: Case facts or judgement text used as surrounding context.
+
+    Returns:
+        One-sentence plain-language outcome summary.
+    """
     llm = _load_llm()
     if llm is None:
         outcome = outcome_entity or "the recorded outcome"
@@ -100,7 +138,14 @@ def summarize_outcome(outcome_entity: str, case_context: str) -> str:
 
 
 def main() -> None:
-    """Print a sample plain-language explanation."""
+    """Print a sample plain-language explanation.
+
+    Args:
+        None.
+
+    Returns:
+        None.
+    """
     context = "The accused used forged approval letters before the bank and was convicted."
     print(translate_charges(["Section 420 IPC", "Section 468 IPC"], context))
     print(summarize_outcome("convicted", context))
